@@ -1,5 +1,11 @@
 # Changelog
 
+### PMDG.B777
+- Updated .NET Packages, SimConnect DLL and Plugin Interface
+
+### FNX.A320
+- Updated .NET Packages, SimConnect DLL and Plugin Interface
+
 ## [2f76ffd] - 2026-11-02
 
 ### FNX.A320
