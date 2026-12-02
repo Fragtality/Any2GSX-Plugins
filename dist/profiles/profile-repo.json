@@ -1,44 +1,47 @@
 {
   "FBW.A320-Profile.json": {
-    "VersionApp": "0.5.0",
-    "ProfileName": "FBW.A320",
-    "VersionProfile": "0.1.2",
-    "Author": "Fragtality",
-    "Name": "FlyByWire A320",
+    "VersionApp": "0.5.5",
     "Description": "Profile for Automation and Volume-Control on the FBW A320.\\r\\nImport the Flightplan in the MCDU to trigger Departure Services.\\r\\nDon't forget to power on the EFB first!\\r\\nThe SmartButton is mapped to the MECH Call Button on the Overhead.",
-    "Aircraft": "FBW A320 (stable/dev)"
+    "Name": "FlyByWire A320",
+    "VersionProfile": "0.1.2",
+    "Aircraft": "FBW A320 (stable/dev)",
+    "ProfileName": "FBW.A320",
+    "Author": "Fragtality"
   },
   "FBW.A380-Profile.json": {
-    "VersionApp": "0.5.0",
-    "ProfileName": "FBW.A380",
-    "VersionProfile": "0.1.2",
-    "Author": "Fragtality",
-    "Name": "FlyByWire A380",
+    "VersionApp": "0.5.5",
     "Description": "Profile for Automation and Volume-Control on the FBW A380.\\r\\nImport the Flightplan in the MCDU to trigger Departure Services.\\r\\nDon't forget to power on the EFB first!\\r\\nThe SmartButton is mapped to the INT/RAD Switch on the ACP (Captain).",
-    "Aircraft": "FBW A380 (stable/dev)"
+    "Name": "FlyByWire A380",
+    "VersionProfile": "0.1.2",
+    "Aircraft": "FBW A380 (stable/dev)",
+    "ProfileName": "FBW.A380",
+    "Author": "Fragtality"
   },
   "FNX.Native.json": {
-    "Author": "Fragtality",
-    "Name": "Fenix - Native",
+    "VersionApp": "0.5.5",
     "Aircraft": "Fenix A320 (all Variants)",
     "Description": "Profile enhancing Fenix' native GSX Integration with Automation and Volume Control",
-    "VersionApp": "0.1.9",
+    "Name": "Fenix - Native",
+    "ProfileName": "Fenix Native",
+    "Author": "Fragtality",
     "VersionProfile": "0.1.3"
   },
   "IFLY.737-Profile.json": {
-    "Author": "FatGingerHead",
-    "Name": "iFLY 737",
+    "ProfileName": "IFLY.737",
     "Aircraft": "iFLY 737 MAX8",
+    "VersionProfile": "0.1.0",
     "Description": "Profile for Automation and Volume-Control for the iFLY B737.\\r\\nIMPORTANT: Set a lower than planned Fuel Amount before starting the Departure Services, else the Fuel Service isn't called with iFly's default of 50% FOB.\\r\\nNOTE: You need to set Fuel and Payload manually and separately! (Fuel when the Hose is connected, Payload when Boarding is running).\\r\\nThe SmartButton is mapped to the INT/RAD Switch on the Captain's ACP.",
-    "VersionApp": "0.1.9",
-    "VersionProfile": "0.1.0"
+    "Author": "FatGingerHead",
+    "VersionApp": "0.5.5",
+    "Name": "iFLY 737"
   },
   "PMDG.737-Profile.json": {
-    "VersionApp": "0.4.10",
-    "Name": "PMDG 737",
-    "Author": "FatGingerHead",
-    "Aircraft": "PMDG 737 (All Variants)",
     "Description": "Profile for Automation and Volume-Control for the PMDG B737.\\r\\nIMPORTANT: Usage of GSX' internal Aircraft Profile is adviced.\\r\\nNOTE: Use 'GRD CALL' Button to trigger Departure Services (after the Aircraft is powered and NAV Lights on)!\\r\\nThe SmartButton is now mapped to the R/T I/C switch on the Radio Panel!",
+    "Author": "FatGingerHead",
+    "VersionApp": "0.5.5",
+    "ProfileName": "PMDG.737",
+    "Name": "PMDG 737",
+    "Aircraft": "PMDG 737 (All Variants)",
     "VersionProfile": "0.2.0"
   }
 }

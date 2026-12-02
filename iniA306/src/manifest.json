@@ -14,19 +14,22 @@
 	"Aircraft": "iniBuilds A300-600 (All Variants)",
 	"Author": "Fragtality",
 	"Url": "https://github.com/Fragtality/Any2GSX-Plugins",
-	"VersionPlugin": "0.5.0",
-	"VersionApp": "0.5.0",
+	"VersionPlugin": "0.5.1",
+	"VersionApp": "0.5.5",
 	"Capabilities": {
 		"HasFobSaveRestore": true,
 		"FuelSync": 8,
 		"CanSetPayload": true,
 		"PayloadSync": 8,
 		"DoorHandling": 12,
-		"DoorsSynced": 16,
+		"DoorsSynced": 18,
 		"GroundEquipmentHandling": 22,
 		"HasSmartButton": true,
 		"VolumeControl": true,
 		"CockpitNotifications": 0
+	},
+	"UpdatePluginSettings": {
+		"Generic.Option.Aircraft.MultiJetway": true
 	},
 	"Settings": [
 		{
@@ -217,6 +220,9 @@
 		"AudioStartupUnmute": {
 			"CPT.VHF1": true,
 			"CPT.INT": true
+		},
+		"PluginSettings": {
+			"Generic.Option.Aircraft.MultiJetway": true
 		}
 	}
 }

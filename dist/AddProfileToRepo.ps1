@@ -1,12 +1,10 @@
-# AddProfileToRepo.ps1 <PROFILE-FILE> <NAME> <AIRCRAFT> <DESCRIPTION> <AUTHOR> <VPROFILE> <VAPP>
+# AddProfileToRepo.ps1 <PROFILE-FILE> <NAME> <AIRCRAFT> <DESCRIPTION> <AUTHOR>
 
 $pathProfileFile = $args[0]
 $name = $args[1]
 $aircraft = $args[2]
 $description = $args[3]
 $author = $args[4]
-$versionProfile = $args[5]
-$versionApp = $args[6]
 
 if (-not (Test-Path -Path "profiles")) {
 	Write-Host "Not executed in dist Directory!"
@@ -21,6 +19,7 @@ if (-not $pathProfileFile -or -not (Test-Path -Path $pathProfileFile)) {
 $fileName = Split-Path $pathProfileFile -leaf
 $pathRepo = Join-Path $pwd.Path "profiles"
 $pathRepoFile = Join-Path $pathRepo "profile-repo.json"
+$manifestData = Get-Content -Path $pathProfileFile -Raw | ConvertFrom-Json
 
 try {
 	$repoData = Get-Content -Path $pathRepoFile -Raw | ConvertFrom-Json
@@ -31,8 +30,9 @@ try {
 		"Aircraft" = $aircraft
 		"Description" = $description
 		"Author" = $author
-		"VersionProfile" = $versionProfile
-		"VersionApp" = $versionApp
+		"ProfileName" = $manifestData.Name
+		"VersionProfile" = $manifestData.ProfileVersion
+		"VersionApp" = (Get-Content -Raw "..\..\Any2GSX\Installer\Payload\version.json" | ConvertFrom-Json).Version
 	}
 	if ($property) {
 		$operation = "updated"
@@ -48,7 +48,7 @@ try {
 		Copy-Item -Path $pathProfileFile -Destination $pathRepo -Force | Out-Null
 	}
 	
-	Write-Host "Profile '$($name)' v$($versionProfile) $operation"
+	Write-Host "Profile '$($name)' v$($manifestData.ProfileVersion) $operation"
 	[DateTimeOffset]::UtcNow.ToUnixTimeSeconds() | Out-File -FilePath (Join-Path $pwd.Path "release-info") -Encoding utf8
 	exit 0
 }

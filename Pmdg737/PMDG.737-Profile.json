@@ -1,6 +1,7 @@
 {
 	"Name": "PMDG.737",
 	"PluginId": "generic",
+	"ProfileVersion": "0.2.0",
 	"ChannelFileId": "PMDG.737",
 	"IsReadOnly": false,
 	"ProfileMatches": [

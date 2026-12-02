@@ -10,19 +10,22 @@
 	"Aircraft": "iniBuilds A340 (All Variants)",
 	"Author": "Fragtality",
 	"Url": "https://github.com/Fragtality/Any2GSX-Plugins",
-	"VersionPlugin": "0.5.0",
-	"VersionApp": "0.5.0",
+	"VersionPlugin": "0.5.1",
+	"VersionApp": "0.5.5",
 	"Capabilities": {
 		"HasFobSaveRestore": true,
 		"FuelSync": 8,
 		"CanSetPayload": true,
 		"PayloadSync": 8,
 		"DoorHandling": 4,
-		"DoorsSynced": 33,
+		"DoorsSynced": 35,
 		"GroundEquipmentHandling": 54,
 		"HasSmartButton": true,
 		"VolumeControl": true,
 		"CockpitNotifications": 1
+	},
+	"UpdatePluginSettings": {
+		"Generic.Option.Aircraft.MultiJetway": true
 	},
 	"Settings": [
 		{
@@ -205,7 +208,8 @@
 			"CPT.INT": true
 		},
 		"PluginSettings": {
-			"Generic.Option.Aircraft.DoorPreferred": 2
+			"Generic.Option.Aircraft.DoorPreferred": 2,
+			"Generic.Option.Aircraft.MultiJetway": true
 		}
 	}
 }

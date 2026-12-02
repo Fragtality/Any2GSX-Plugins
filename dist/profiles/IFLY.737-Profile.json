@@ -1,6 +1,7 @@
 {
 	"Name": "IFLY.737",
 	"PluginId": "generic",
+	"ProfileVersion": "0.1.0",
 	"ChannelFileId": "IFLY.737",
 	"IsReadOnly": false,
 	"ProfileMatches": [

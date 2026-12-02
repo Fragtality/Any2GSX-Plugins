@@ -19,8 +19,8 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="CFIT.AppFramework" Version="2026.318.20.1504" />
-    <PackageReference Include="CFIT.SimConnectLib" Version="2026.318.20.1495" />
+    <PackageReference Include="CFIT.AppFramework" Version="2026.336.20.2777" />
+    <PackageReference Include="CFIT.SimConnectLib" Version="2026.336.20.2765" />
   </ItemGroup>
 
   <ItemGroup>

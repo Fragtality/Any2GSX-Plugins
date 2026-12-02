@@ -7,8 +7,8 @@
 	"Aircraft": "PMDG B777 (All Variants)",
 	"Author": "Fragtality",
 	"Url": "https://github.com/Fragtality/Any2GSX-Plugins",
-	"VersionPlugin": "0.5.4",
-	"VersionApp": "0.5.4",
+	"VersionPlugin": "0.5.5",
+	"VersionApp": "0.5.5",
 	"Capabilities": {
 		"HasFobSaveRestore": true,
 		"FuelSync": 8,
@@ -24,6 +24,10 @@
 	"AircraftProfileEntries": [
 		"pmdg 777-200er"
 	],
+	"UpdateProfileProperties": { },
+	"UpdatePluginSettings": {
+		"Generic.Option.Aircraft.MultiJetway": true
+	},
 	"Settings": [
 		{
 			"Key": "PMDG.777.Option.ClearVehicles",
@@ -179,7 +183,8 @@
 		"RunAutomationService": true,
 		"RunAudioService": true,
 		"PluginSettings": {
-			"Generic.Option.Aircraft.ForceUnderground": true
+			"Generic.Option.Aircraft.ForceUnderground": true,
+			"Generic.Option.Aircraft.MultiJetway": true
 		}
 	}
 }

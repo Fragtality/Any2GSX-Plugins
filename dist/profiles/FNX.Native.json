@@ -1,6 +1,7 @@
 {
 	"Name": "Fenix Native",
 	"PluginId": "generic",
+	"ProfileVersion": "0.1.3",
 	"ChannelFileId": "FNX.A320",
 	"IsReadOnly": false,
 	"ProfileMatches": [

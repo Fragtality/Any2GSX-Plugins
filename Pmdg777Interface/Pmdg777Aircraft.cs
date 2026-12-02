@@ -361,6 +361,11 @@ namespace Pmdg777Interface
             return Task.FromResult(DoorManager.HasOpenDoors());
         }
 
+        public override Task<bool> GetSupportMultiJetway()
+        {
+            return Task.FromResult(!IsCargo && ISettingProfile?.GetSetting<bool>(GenericSettings.OptionAircraftDoorMultiJetway) == true);
+        }
+
         public override Task<bool> IsDoorCustom(GsxDoor gsxDoor)
         {
             return Task.FromResult(true);

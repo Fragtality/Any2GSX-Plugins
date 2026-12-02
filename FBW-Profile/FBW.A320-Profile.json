@@ -1,6 +1,7 @@
 {
 	"Name": "FBW.A320",
 	"PluginId": "generic",
+	"ProfileVersion": "0.1.2",
 	"IsReadOnly": false,
 	"ProfileMatches": [
 		{

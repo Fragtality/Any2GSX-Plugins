@@ -1,5 +1,27 @@
 # Changelog
 
+### PMDG.B777
+- Updated Plugin Interface
+  - Added new GetSupportMultiJetway Method to return always false on Cargo (else depends on the Setting)
+
+### FNX.A320
+- Updated Plugin Interface
+  - Added new GetSupportMultiJetway Method to return always false (A321 doesn't have Exit2 configured)
+- Added back Plugin Support to sync Doors on Jetway
+
+### INI.A306
+- Update Plugin Manifest to set/enable Multi-Jetway Support
+
+### INI.A330
+- Update Plugin Manifest to set/enable Multi-Jetway Support
+
+### INI.A340
+- Update Plugin Manifest to set/enable Multi-Jetway Support
+
+### INI.A350
+- Update Plugin Manifest to set/enable Multi-Jetway Support
+
+
 ## [f7ed913] - 2026-11-14
 
 ### PMDG.B777
