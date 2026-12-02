@@ -1,5 +1,7 @@
 # Changelog
 
+## [fa0cbbd] - 2026-12-02
+
 ### PMDG.B777
 - Updated Plugin Interface
   - Added new GetSupportMultiJetway Method to return always false on Cargo (else depends on the Setting)
@@ -21,6 +23,7 @@
 ### INI.A350
 - Update Plugin Manifest to set/enable Multi-Jetway Support
 
+<br/><br/>
 
 ## [f7ed913] - 2026-11-14
 
